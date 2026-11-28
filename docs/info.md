@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-This is the unmodified starter design from the Tiny Tapeout Verilog template: `tt_um_example` drives `uo_out` with the sum of `ui_in` and `uio_in` and ties `uio_out` and `uio_oe` to zero. It exists to time how long an unaffiliated individual needs to get from an empty template to a hardened, verified GDSII layout using only a browser.
+This is the unmodified starter design from the Tiny Tapeout Verilog template, renamed `tt_um_bhoot1234567890_adder` because the portal requires a unique top-module name: it drives `uo_out` with the sum of `ui_in` and `uio_in` and ties `uio_out` and `uio_oe` to zero. It exists to time how long an unaffiliated individual needs to get from an empty template to a hardened, verified GDSII layout using only a browser.
 
 ## How to test
 
