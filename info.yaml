@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "Starter tile: unmodified tt_um_example"      # Project title
+  title:        "Starter tile: unmodified example design"      # Project title
   author:       "bhoot1234567890"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Unmodified Tiny Tapeout starter design, built to time browser-only access to an RTL-to-GDS flow"      # One line description of what your project does
@@ -11,7 +11,7 @@ project:
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_example"
+  top_module:  "tt_um_bhoot1234567890_adder"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
